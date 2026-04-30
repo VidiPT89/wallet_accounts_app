@@ -1,4 +1,4 @@
-# 💳 carteira2026
+# 💳 carteira2026 / Wallet
 
 > *Two people. One shared wallet. Finally, a way to stop arguing about who paid for dinner.*
 
@@ -68,14 +68,6 @@ This version was adapted from the original which used a Supabase backend. The in
 - There is no iCloud sync in this version. If you delete the app, the data goes with it.
 - The settlement system assumes both users are honest. No blockchain required.
 - Dark mode only. Light mode was never considered.
-
----
-
-## Context
-
-Part of my iOS development journey at **CESAE Digital** — where I went from *"what is a view"* to building full SwiftUI apps with observable state, local persistence, and two-factor wallet arguments.
-
-Previous project: a Premier League stats viewer. This one has higher stakes — real money, real people, real consequences.
 
 ---
 
